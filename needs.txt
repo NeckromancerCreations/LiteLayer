@@ -1,0 +1,2 @@
+FFmpeg (ffprobe)|file:ffprobe.exe;%LOCALAPPDATA%\Microsoft\WinGet\Links\ffprobe.exe;%ProgramW6432%\DVDStyler\bin\ffprobe.exe|winget:Gyan.FFmpeg
+DVDStyler|file:%ProgramW6432%\DVDStyler\bin\DVDStyler.exe;%ProgramFiles(x86)%\DVDStyler\bin\DVDStyler.exe|winget:AlexThuering.DVDStyler
