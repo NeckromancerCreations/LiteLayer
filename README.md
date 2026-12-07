@@ -29,3 +29,7 @@ FFmpeg is only needed to detect runtimes.
 ## Running it
 
 Run `LiteLayer.exe` from the release, or `LiteLayer.bat` from the source. `LiteLayer-Setup-Check.exe` shows what is missing and has a button to get each item.
+
+## License
+
+MIT, see `LICENSE`.
