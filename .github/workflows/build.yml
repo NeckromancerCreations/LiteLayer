@@ -1,0 +1,26 @@
+name: Build
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile
+        shell: pwsh
+        run: |
+          $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          New-Item -ItemType Directory out | Out-Null
+          & $csc /nologo /target:winexe /out:out\LiteLayer.exe '/resource:LiteLayer.ps1,LiteLayer.ps1' Launcher.cs LauncherInfo.cs
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & $csc /nologo /target:winexe /out:out\LiteLayer-Setup-Check.exe '/resource:needs.txt,needs' SetupCheck.cs SetupCheckInfo.cs
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LiteLayer
+          path: out/*.exe
+          if-no-files-found: error

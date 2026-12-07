@@ -33,3 +33,16 @@ Run `LiteLayer.exe` from the release, or `LiteLayer.bat` from the source. `LiteL
 ## License
 
 MIT, see `LICENSE`.
+
+## Code signing policy
+
+Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+
+Signing is pending approval, so current downloads are unsigned.
+
+* Author, reviewer and approver: [NeckromancerCreations](https://github.com/NeckromancerCreations)
+* Privacy: this program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
+
+## Uninstalling
+
+Delete the exe and the `%LOCALAPPDATA%\LiteLayer` folder.
